@@ -529,6 +529,8 @@ section {
 .badge-terraform .badge-mark { background: #844fba; color: #fff; }
 .badge-bicep .badge-mark { background: #22d3ee; }
 .badge-docker .badge-mark { background: #2496ed; color: #fff; }
+.badge-entra .badge-mark { background: #0078d4; color: #fff; }
+.badge-devops .badge-mark { background: #0062ad; color: #fff; }
 
 .cert-grid {
     display: grid;
